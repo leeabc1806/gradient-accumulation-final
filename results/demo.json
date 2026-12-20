@@ -1,0 +1,6 @@
+{
+  "micro_batch_size": 4,
+  "accumulation_steps": 8,
+  "first_32_max_abs_diff_vs_a": 7.450580596923828e-09,
+  "steps": 1
+}

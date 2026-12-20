@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "torch_version": "2.7.1+cpu",
+  "scikit_learn_version": "1.7.0",
+  "train_count": 1280,
+  "test_count": 517,
+  "epochs": 5,
+  "experiments": {
+    "A": {
+      "first_32_max_abs_diff_vs_a": 0.0,
+      "steps": 200,
+      "test_correct": 457,
+      "test_accuracy": 0.8839458413926499
+    },
+    "B": {
+      "first_32_max_abs_diff_vs_a": 0.01152164489030838,
+      "steps": 800,
+      "test_correct": 493,
+      "test_accuracy": 0.9535783365570599
+    },
+    "C": {
+      "first_32_max_abs_diff_vs_a": 7.450580596923828e-09,
+      "steps": 200,
+      "test_correct": 457,
+      "test_accuracy": 0.8839458413926499
+    }
+  }
+}
